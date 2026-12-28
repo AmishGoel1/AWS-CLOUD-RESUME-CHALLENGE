@@ -1,0 +1,21 @@
+# Local .terraform directories (downloaded providers/modules)
+.terraform/
+
+# .tfstate files (contain sensitive infrastructure state)
+*.tfstate
+*.tfstate.*
+
+# Variable files (may contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Environment variable files
+.env
+
+# Crash logs and saved plan files
+crash.log
+*.tfplan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
