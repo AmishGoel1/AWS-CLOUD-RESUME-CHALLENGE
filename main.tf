@@ -47,7 +47,7 @@ resource "aws_s3_bucket_server_side_encryption_configuration" "cloud-resume-buck
 resource "aws_s3_bucket_versioning" "cloud-resume-bucket-versioning" {
   bucket = aws_s3_bucket.cloud-resume-bucket.id
   versioning_configuration {
-    status = true
+    status = "Enabled"
   }
 }
 
